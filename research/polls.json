@@ -1,5 +1,5 @@
 {
-  "compiled": "2026-10-26",
+  "compiled": "2026-11-02",
   "notes": "Citywide polls of New York City adults, registered voters or likely voters, fielded Jan 1 to Oct 2, 2026, that measured Mayor Mamdani's job approval, performance rating or favorability. Only four qualifying citywide releases were found and verified: Marist (adults+RV, approval and favorability), Emerson/PIX11 (RV approval), Honan Strategy Group (LV approval, which publishes only the Jewish/non-Jewish split), Suffolk (RV excellent/good/fair/poor performance). The three measure types are not interchangeable. Approval is a binary approve/disapprove question. Performance is a four-point scale on which 'fair' is counted as negative. Favorability is about the person, not the job. 'statewide_context' holds statewide polls (Siena, Quinnipiac, Data for Progress) that report a New York City regional subsample. They are NOT citywide polls, and their NYC subsample sizes are unpublished, so keep them off the main series or label them clearly. Split entries: 'value' = approve/positive %, 'disapprove' = disapprove/negative %. Excluded: congressional-district polls of Democratic primary voters (Emerson/PIX11 May 16-17, 2026, NY-7/10/12), PPP NY-12 (Feb 26-27, 2026) and the Honan December 2025 poll (fielded before the inauguration). The New York Times article from about Oct 1-2, 2026 could not be reached (nytimes.com is blocked for this agent's tools). See gaps.md.",
   "polls": [
     {
@@ -1046,6 +1046,33 @@
       "url": "https://www.dataforprogress.org/blog/2026/6/8/voters-in-new-york-believe-that-us-military-aid-to-israel-should-be-halted-and-that-israel-is-committing-a-genocide-in-gaza",
       "quote": "New York voters report higher favorability of Senator Bernie Sanders (+15), Mayor Zohran Mamdani (+7), and Representative Alexandria Ocasio-Cortez (+3)",
       "confidence": "MEDIUM (net +7 from DFP; 48/41 and the NYC 61/35 come from an aggregator only, LOW)"
+    },
+    {
+      "id": "siena-20261028",
+      "pollster": "Siena Research Institute",
+      "population": "NYS LV",
+      "field_start": "2026-10-19",
+      "field_end": "2026-10-22",
+      "release_date": "2026-10-28",
+      "n": 807,
+      "moe": 4.1,
+      "statewide": {
+        "favorable": 47,
+        "unfavorable": 43,
+        "dk": 10
+      },
+      "nyc_subsample": {
+        "favorable": 69,
+        "unfavorable": 28,
+        "dk": 3,
+        "source": "crosstabs PDF (2026-October-SNY-Crosstabs.pdf), page 2, Q12, Region column NYC; release text gives 69-28"
+      },
+      "mode": "dual frame landline and cell phone (494) plus text to web (313), sampled from L2 voter file",
+      "wording": "Do you have a favorable or unfavorable opinion about Zohran Mamdani?",
+      "url": "https://sri.siena.edu/wp-content/uploads/2026/10/2026-October-SNY-Poll-Release.pdf",
+      "crosstabs_url": "https://sri.siena.edu/wp-content/uploads/2026/10/2026-October-SNY-Crosstabs.pdf",
+      "quote": "Zohran Mamdani’s favorability rating is 47-43%. It was 46-44% last month. He is popular with Democrats, 75-16%, and is better than two-to-one favorable in New York City, 69-28%, up from 60-31% last month.",
+      "confidence": "HIGH"
     }
   ]
 }
